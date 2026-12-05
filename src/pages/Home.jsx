@@ -9,7 +9,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section style={{ paddingTop: 64, paddingBottom: 48 }}>
-        <div className="container" style={styles.heroGrid}>
+        <div className="container hero-grid">
           <div>
             <h1 style={styles.heroName}>
               {profile.firstName}<br />{profile.lastName}<span style={{ color: 'var(--accent)' }}>.</span>
@@ -99,12 +99,6 @@ export default function Home() {
 }
 
 const styles = {
-  heroGrid: {
-    display: 'grid',
-    gridTemplateColumns: '1fr 1.1fr 1fr',
-    gap: 32,
-    alignItems: 'center',
-  },
   heroName: { fontSize: 44, fontWeight: 600 },
   rule: { width: 48, height: 4, background: 'var(--accent)', margin: '20px 0 28px', borderRadius: 2 },
   socialsRow: { display: 'flex', flexDirection: 'column', gap: 12 },

@@ -11,7 +11,7 @@ export const profile = {
   photo: "/assets/hassan.jpg",
   resumeFile: "/resume.pdf",
   tagline: "Web Developer based in Pakistan.",
-  intro: "Frontend developer with 6 months of freelance experience building responsive, user-focused interfaces with React.js. Currently completing a Bachelor's in Business & Information Technology at Virtual University of Pakistan.",
+  intro: "Frontend developer with 1 Year of freelance experience building responsive, user-focused interfaces with React.js. Currently completing a Bachelor's in Business & Information Technology at Virtual University of Pakistan.",
   story: "I started learning frontend development by building small UI clones and freelance projects, focusing on React.js, responsive layouts, and clean component structure. I'm currently looking for an entry-level frontend role — remote or based in Pakistan — where I can keep building real product work.",
   email: "mhassanch02@gmail.com",
   phone: "+92 340 6084213",
@@ -20,7 +20,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: "6", label: "Months Freelance Experience" },
+  { value: "1", label: "Year Freelance Experience" },
   { value: "1", label: "Live Project Shipped" },
 ]
 
